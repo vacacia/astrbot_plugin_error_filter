@@ -1,0 +1,6 @@
+name: astrbot_plugin_error_filter
+desc: 基于正则的错误消息拦截插件
+help: 在插件配置中设置 patterns, 命中后拦截消息并可按需转发
+version: v0.1.0
+author: acacia
+repo: https://github.com/vacacia/astrbot_plugin_error_filter

@@ -1,0 +1,19 @@
+{
+  "patterns": {
+    "description": "拦截词/正则列表",
+    "type": "list",
+    "default": [
+      "请求失败",
+      "出现异常",
+      "TimeoutError",
+      "❌"
+    ],
+    "hint": "命中任一正则时，将拦截并不发送这条消息。若仅做关键词匹配，请避免输入正则特殊字符：. ^ $ * + ? ( ) [ ] { } | \\ 。适用范围：bot 发送的文本（常规回复 + 核心 direct send）。"
+  },
+  "forward_umo": {
+    "description": "转发的会话ID",
+    "hint": "将被拦截的消息转发到此会话。填 admin 则转发给配置中的所有 Bot 管理员；填 纯数字 默认按私聊用户ID处理；留空则不转发",
+    "type": "string",
+    "default": "admin"
+  }
+}
